@@ -1,7 +1,7 @@
 Content page can be created under Home node by clicking on 3 dots (appears home node title before if hover mouse)
 
 ## Content page:
-1. Page name(required)
+1. Page name (required)
 1. Content tab (optional)
 1. Navigation tab (required)
 1. Search tab (optional)
@@ -19,8 +19,32 @@ Content page can be created under Home node by clicking on 3 dots (appears home 
 
 ### Navigation
 1. Navigation name (on UI is shown - in breadcrumbs and left navigation panel, on Page header)
-1. Hide from Left Navigation switcher (on/off toggle)
+1. Hide from Left Navigation (on/off toggle)
 1. Hide from Sub Navigation (on/off toggle)
+
+### Search
+With "Use In Search"  on/off toggle
+
+### Promotion
+With "Promote on central feed" checkbox.
+Selected Promote checkbox expand Promote settings:
+1. Title (required)
+1. Description (required)
+1. Publish date with current date and time preselected (required). Can be changed by the calendar dropdown. Canbe cleared by cross button
+1. Files selector
+
+### Open graph
+1. Title
+1. Description
+1. Image
+
+### Info tab
+1. Page link block (lead to page)
+1. History block (history changes) with paging
+1. Scheduled Publishing. Publish and unpublish date can be changed
+1. General. Info about Status, Created date, Document Type, Template and Id.
+
+
 
 
 
