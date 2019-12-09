@@ -23,4 +23,6 @@
 1. Site settings
 1. User/System tags
 
-## Recycle bin node contains: deleted data. Its can be restored
+## Recycle bin node contains: 
+
+deleted data. Its can be restored
