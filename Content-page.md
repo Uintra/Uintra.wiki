@@ -1,4 +1,9 @@
-Content page can be created under Home node by clicking on 3 dots (appears home node title before if hover mouse)
+# Content page 
+1. Can be created under Home node by clicking on 3 dots (appears home node title before if hover mouse).
+1. It's possible to edit and delete page.
+1. It's possible to create/edit/delete sub-page under content page
+1. It's possible to create/edit/delete Heading node. Its a Title in left navigation menu for content pages
+
 
 ## Content page:
 1. Page name (required)
