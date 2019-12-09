@@ -1,9 +1,9 @@
-Content tab contain:
+# Content tab contain:
 1. Home node
 2. Data node
 3. Recycle bin node
 
-Home node contains:
+## Home node contains:
 1. Preset pages:
 * Groups
 * Profile
@@ -17,10 +17,10 @@ Home node contains:
 * Forbidden
 1. Content pages added by Umbraco user
 
-Data node contain:
+## Data node contain:
 1. Global panels
 1. Shared link folder
 1. Site settings
 1. User/System tags
 
-Recycle bin node contain: deleted data. Its can be restored
+## Recycle bin node contains: deleted data. Its can be restored
