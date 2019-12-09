@@ -11,8 +11,8 @@ Content page can be created under Home node by clicking on 3 dots (appears home 
 
 ### Content tab:
 1. Page body with 
-- one column row
-- two column row
+-one column row
+-two column row
 can be added and removed
 1. Left page column  with one column row can be added and removed
 1. Local and Global panels can be added and removed
