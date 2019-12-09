@@ -1,0 +1,1 @@
+[to do] UI. Content page
