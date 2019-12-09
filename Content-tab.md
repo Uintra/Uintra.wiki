@@ -23,5 +23,4 @@ Data node contain:
 1. Site settings
 1. User/System tags
 
-Recycle bin node contain:
-Deleted data. Its can be restored
+Recycle bin node contain: deleted data. Its can be restored
