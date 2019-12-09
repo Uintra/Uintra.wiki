@@ -26,6 +26,7 @@ Clicking on collapsed filter should expand it with filter options:
 Activity list of news, events, bulletins, group news, group events, group bulleting, promotions.
 
 **Activity block (for each activity)**
+
 Headline:
 1. User/creator avatar (round stub with first char of user name)
 1. User name
