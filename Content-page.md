@@ -30,7 +30,7 @@ With "Promote on central feed" checkbox.
 Selected Promote checkbox expand Promote settings:
 1. Title (required)
 1. Description (required)
-1. Publish date with current date and time preselected (required). Can be changed by the calendar dropdown. Canbe cleared by cross button
+1. Publish date with current date and time preselected (required). Can be changed by the calendar dropdown. Can be cleared by cross button
 1. Files selector
 
 ### Open graph
@@ -49,7 +49,7 @@ Save - saves all  changes and not publish page
 Save and publish - all changes are saved and page is available on UI
 
 ### Preview 
-Page previerw without publishing
+Page preview without publishing
 
 
 
