@@ -6,6 +6,22 @@ Content tab contain:
 Home node contains:
 1. Preset pages:
 * Groups
-* 
+* Profile
+* Profile edit
+* Bulletins
+* Events
+* News
+* Notifications
+* Error 
+* Search
+* Forbidden
+1. Content pages added by Umbraco user
 
+Data node contain:
+1. Global panels
+1. Shared link folder
+1. Site settings
+1. User/System tags
 
+Recycle bin node contain:
+Deleted data. Its can be restored
