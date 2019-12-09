@@ -4,6 +4,7 @@
 3. Recycle bin node
 
 ## Home node contains:
+1. Content pages added by Umbraco user
 1. Preset pages:
 * Groups
 * Profile
@@ -15,7 +16,7 @@
 * Error 
 * Search
 * Forbidden
-1. Content pages added by Umbraco user
+
 
 ## Data node contain:
 1. Global panels
