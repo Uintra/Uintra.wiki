@@ -44,7 +44,12 @@ Selected Promote checkbox expand Promote settings:
 1. Scheduled Publishing. Publish and unpublish date can be changed
 1. General. Info about Status, Created date, Document Type, Template and Id.
 
+### "Save and publish"/"Save"
+Save - saves all  changes and not publish page
+Save and publish - all changes are saved and page is available on UI
 
+### Preview 
+Page previerw without publishing
 
 
 
