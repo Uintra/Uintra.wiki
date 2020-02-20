@@ -2,5 +2,5 @@
 
 ## Contents:
 
-# [Umbraco](https://github.com/Uintra/Uintra/wiki/1.-Umbraco)
-# [UI](https://github.com/Uintra/Uintra/wiki/2.-UI)
+# [1. Umbraco](https://github.com/Uintra/Uintra/wiki/1.-Umbraco)
+# [2. UI](https://github.com/Uintra/Uintra/wiki/2.-UI)
