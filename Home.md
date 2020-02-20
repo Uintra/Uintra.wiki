@@ -1,6 +1,6 @@
-Welcome to the Uintra wiki!
+**Welcome to the Uintra wiki!**
 
-Contents:
+## Contents:
 
-# 1. [Umbraco](https://github.com/Uintra/Uintra/wiki/1.-Umbraco)
-# 1. [UI](https://github.com/Uintra/Uintra/wiki/2.-UI)
+# [Umbraco](https://github.com/Uintra/Uintra/wiki/1.-Umbraco)
+# [UI](https://github.com/Uintra/Uintra/wiki/2.-UI)
