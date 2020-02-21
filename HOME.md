@@ -1,4 +1,4 @@
-# **Welcome to the Uintra wiki!**
+### Welcome to the Uintra wiki!
 
 # Contents
 
